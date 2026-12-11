@@ -81,7 +81,7 @@ Chassis Type:2UGW-REV2
 Chassis Type:AV15
 Chassis Type:SR_AV15
 Chassis Type:C8
-Chassis Type:SR_C8
+Chassis Type:C8_UBM
 Chassis Type:F2
 Chassis Type:F8X1
 Chassis Type:F8X2
@@ -105,7 +105,7 @@ Chassis Type:PRO4
 Chassis Type:PRO8
 Chassis Type:PRO15
 Chassis Type:MI4
-Chassis Type:SR_MI4
+Chassis Type:MI4_UBM
 Chassis Type:Q30
 Chassis Type:SR_Q30
 Chassis Type:S45
