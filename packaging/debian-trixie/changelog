@@ -1,3 +1,9 @@
+serial45d (3.1.1-1trixie) trixie; urgency=medium
+
+  * Update naming scheme for storinator refresh models
+
+ -- Joshua Boudreau <jboudreau@45drives.com>  Tue, 15 Dec 2026 09:12:20 -0400
+
 serial45d (3.1.0-1trixie) trixie; urgency=medium
 
   * Add support for storinator refresh models
