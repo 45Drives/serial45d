@@ -351,6 +351,8 @@ Product Name:Storinator-Q30-Turbo
 Product Name:Storinator-Q30-Turbo-G
 Product Name:Storinator-Q30-Base
 Product Name:Storinator-Q30-Enhanced
+Product Name:Storinator-SR_Q30-Base
+Product Name:Storinator-SR_Q30-Enhanced
 Product Name:Storinator-SR_Q30-Turbo
 Product Name:Storinator-S45-Base
 Product Name:Storinator-S45-Base-B
@@ -367,6 +369,7 @@ Product Name:Storinator-XL60-Enhanced-AMD
 Product Name:Storinator-XL60-Enhanced-S
 Product Name:Storinator-XL60-Turbo
 Product Name:Storinator-XL60-Turbo-G
+Product Name:Storinator-SR_XL60-Base
 Product Name:Storinator-SR_XL60-Enhanced
 Product Name:Storinator-SR_XL60-Turbo
 Product Name:Stornado-2U-Base-B
